@@ -2,6 +2,7 @@
   "$schema": "https://getcomposer.org/schema.json",
   "name": "windpress/windpress",
   "description": "Tailwind CSS for WordPress",
+	"type": "wordpress-plugin",
   "version": "1.0.0",
   "license": "GPL-3.0-or-later",
   "autoload": {
