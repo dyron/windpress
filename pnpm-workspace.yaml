@@ -1,0 +1,26 @@
+packages:
+  - resources/packages/*
+
+minimumReleaseAge: 0
+
+allowBuilds:
+  '@parcel/watcher': true
+  '@tailwindcss/oxide': true
+  esbuild: true
+  vue-demi: true
+
+patchedDependencies:
+  is-core-module@2.18.0: resources/patches/is-core-module@2.18.0.patch
+  modern-monaco@0.4.2: resources/patches/modern-monaco@0.4.2.patch
+  tailwindcss@3.4.19: resources/patches/tailwindcss@3.4.19.patch
+  vm-browserify@1.1.2: resources/patches/vm-browserify@1.1.2.patch
+
+updateConfig:
+  ignoreDependencies:
+    - tailwindcss3
+
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@1.5.0
+  vite-plus: 1.5.0
+overrides:
+  vite@*: "catalog:"

@@ -48,7 +48,7 @@ class Editor
 
         $handle = WIND_PRESS::WP_OPTION . ':integration-oxygen-editor';
 
-        Vite::assets()->enqueue('assets/integration/oxygen/main.js', [
+        Vite::assets()->enqueue('resources/integration/oxygen/main.js', [
             'handle' => $handle,
             'in_footer' => true,
         ]);
@@ -73,7 +73,7 @@ class Editor
 
                 let iframeWindow = document.getElementById('iframe');
 
-                wp.hooks.addFilter('windpressbreakdance-autocomplete-items-query', 'windpressbreakdance', async (autocompleteItems, text) => {
+                wp.hooks.addFilter('windpressoxygen-autocomplete-items-query', 'windpressoxygen', async (autocompleteItems, text) => {
                     const windpress_suggestions = await iframeWindow.contentWindow.windpress.module.autocomplete.query(text);
 
                     return [...windpress_suggestions, ...autocompleteItems];

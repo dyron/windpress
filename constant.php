@@ -26,7 +26,7 @@ class WIND_PRESS
     /**
      * @var string
      */
-    public const VERSION = '3.3.79';
+    public const VERSION = '3.3.95';
 
     /**
      * @var string
@@ -50,9 +50,8 @@ class WIND_PRESS
      * @var array
      */
     public const EDD_STORE = [
-        'store_url' => 'https://rosua.org',
+        'store_url' => 'https://jooo.si',
         'item_id' => 2250, // WindPress or Yabe Siul
-        'author' => 'idrosua',
     ];
 
     /**

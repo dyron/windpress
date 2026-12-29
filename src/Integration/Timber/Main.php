@@ -49,13 +49,14 @@ class Main implements IntegrationInterface
             'id' => $this->get_name(),
             'name' => __('Timber', 'windpress'),
             'description' => __('Timber integration', 'windpress'),
+            'source_index' => 1,
             'callback' => Config::get(sprintf('integration.%s.compile.enabled', $this->get_name()), true)
                     ? Compile::class
                     : static fn() => []
             ,
             'enabled' => $this->is_enabled(),
             'type' => 'plugin',
-            'homepage' => 'https://upstatement.com/timber/?ref=windpress',
+            'homepage' => 'https://upstatement.com/timber/?ref=jooosi',
             'is_installed_active' => static function () {
                 $is = -1;
                 $is += Common::is_plugin_installed('Timber') ? 1 : 0;
